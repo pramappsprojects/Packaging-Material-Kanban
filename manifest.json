@@ -1,0 +1,16 @@
+{
+  "name": "Packaging Material Kanban Management System",
+  "short_name": "PkgKanban",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "theme_color": "#1d4ed8",
+  "background_color": "#f8fafc",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9Ijk2IiBmaWxsPSIjMWQ0ZWQ4Ii8+PHBhdGggZD0iTTEyOCAxOTJsMTI4LTY0IDEyOCA2NHYxMjhsLTEyOCA2NC0xMjgtNjRWMTkyeiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjI4IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTEyOCAxOTJsMTI4IDY0IDEyOC02NE0yNTYgMjU2djEyOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTNjNWZkIiBzdHJva2Utd2lkdGg9IjI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L3N2Zz4=",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
